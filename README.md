@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hi There. I We Are BitBend
+  BitBend
 </h1>
 
 <div align="center">
